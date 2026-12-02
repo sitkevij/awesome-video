@@ -225,6 +225,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [lossless-cut](https://github.com/mifi/lossless-cut) - Cross platform GUI tool for lossless trimming / cutting of video and audio files using ffmpeg.
 - [lottie-render](https://github.com/steven-panxd/lottie-render) - Render Lottie JSON animations to MP4 using Playwright and FFmpeg, as a Node.js library, command-line tool, or self-hosted HTTP service.
 - [MLT](https://github.com/mltframework/mlt) - MLT Multimedia Framework.
+- [mp4mini](https://mp4mini.com/) - Free browser-based video compressor that shrinks videos to an exact target size in MB locally using WebCodecs and FFmpeg, with no uploads or watermarks.
 - [multistreamer](https://github.com/jprjr/multistreamer) - A webapp for publishing video to multiple streaming services at once.
 - [nginx-rtmp-module](https://github.com/arut/nginx-rtmp-module) - NGINX-based Media Streaming Server.
 - [nginx-vod-module](https://github.com/kaltura/nginx-vod-module) - NGINX-based MP4 Repackager.
