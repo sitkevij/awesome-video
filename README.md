@@ -62,6 +62,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [Picute](https://picute.net/en/tools/subtitle-encoding-converter) - Browser-based tool to repair garbled (mojibake) subtitle files by re-decoding legacy encodings (Shift-JIS, EUC-KR, GB18030, Big5) to UTF-8.
 - [suba](https://github.com/xy3/suba) - Automatically sync VTT or SRT subtitles with video.
 - [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) - Free and open source editor for video subtitles.
+- [VideoTranslator.org](https://videotranslator.org) - Browser-based AI video subtitle translator and bilingual SRT/VTT/ASS editor supporting up to 2-hour uploads across 31 languages.
 - [vtt.js](https://github.com/mozilla/vtt.js) - A JavaScript implementation of the WebVTT specification.
 - [WebVTT](https://www.w3.org/TR/webvtt1/) - WebVTT W3C 'Web Video Text Tracks Format' specification.
 - [WhisperSubs](https://github.com/GeiserX/whisper-subs) - Jellyfin plugin that writes subtitles for library titles that have none, by transcribing their audio with local Whisper models.
