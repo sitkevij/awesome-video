@@ -39,6 +39,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 ## Analysis tools
 
 - [bitrate-plotter](https://github.com/CrypticSignal/bitrate-plotter) - Plots a graph showing the bitrate every second or the bitrate of every GOP.
+- [Fluger M3U8 Player](https://fluger.tv/player) - In-browser HLS player that checks a stream link and reports its renditions, live or on demand, and why it fails to play.
 - [MpegTsAnalyzer](https://github.com/small-teton/MpegTsAnalyzer) - Analyzer of MPEG2 Transport Stream.
 - [plot-av](https://github.com/wangyoucao577/plot-av) - Plot Audio/Video streams for better insights.
 - [QCtools](https://github.com/bavc/qctools) - Quality Control Tools for Video Preservation, helps users to analyze and understand digitized video files.
