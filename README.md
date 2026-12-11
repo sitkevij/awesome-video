@@ -215,6 +215,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [FastlyConvert](https://www.fastlyconvert.com/) - Free online video converter and compressor. Supports MKV to MP4, video compression, video to GIF. Browser-based, no installation required.
 - [FFmpeg](http://ffmpeg.org) - A complete, cross-platform solution to record, convert and stream audio and video.
 - [ffmpeg-explorer](https://github.com/antiboredom/ffmpeg-explorer/) - Interactive FFMPEG Command Generator.
+- [FFWetrics](https://github.com/djibe/FFWetrics) - Browser-only video quality metrics (easily compute VMAF, SSIM, PSNR using FFmpeg)
 - [Flowblade](https://github.com/jliljebl/flowblade) - Video editor for Linux.
 - [fluster](https://github.com/fluendo/fluster) - Testing framework for decoders conformance.
 - [gifify](https://github.com/vvo/gifify) - Convert any video file to an optimized animated GIF.
