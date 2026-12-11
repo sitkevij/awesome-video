@@ -54,6 +54,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 
 - [ARVideoKit](https://github.com/AFathi/ARVideoKit) - Capture & record ARKit videos, photos, live photos, and GIFs.
 - [kaleidoscope](https://github.com/thiagopnts/kaleidoscope) - An embeddable, lightweight 360º video/image viewer.
+- [Vidovo](https://github.com/roy-tong/Vidovo) - Open-source engineering candidate for deterministic 360° spatial video reframing and OTIO/FCPXML NLE timeline compilation (UEP).
 
 ## Captions and Subtitles
 
