@@ -231,6 +231,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [Olive](https://github.com/olive-editor/olive) - Free non-linear video editor.
 - [ott-packager](https://github.com/cannonbeach/ott-packager) - OTT streaming packager supporting ABR streaming for DASH and HLS.
 - [PHP-FFmpeg-video-streaming](https://github.com/aminyazdanpanah/PHP-FFmpeg-video-streaming) - Package media content for online streaming(DASH and HLS) using FFmpeg.
+- [PulsarKit](https://pulsarkit.com/video/fps) - Change a video's frame rate (24, 25, 30, 50, 60 fps or a custom value) in the browser; the file is processed on the device, no sign-up.
 - [QtAV](https://github.com/wang-bin/QtAV) - A cross-platform multimedia framework based on Qt and FFmpeg.
 - - [remove-audio.com](https://remove-audio.com) — Free browser-based tool to remove audio from video files. Local processing via WebAssembly, no uploads, no signup. Supports MP4, MOV, MKV, AVI, WEBM. Batch up to 20 clips.
 - [qtlmovie](https://github.com/qtlmovie/qtlmovie) - A specialized Qt frontend for FFmpeg and other free media tools.
