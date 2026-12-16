@@ -151,6 +151,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 ### Javascript
 
 - [channel-engine](https://github.com/Eyevinn/channel-engine) - VOD to Live Engine Library.
+- [fcpxml-premiere-xml](https://github.com/shenjiayi692-maker/fcpxml-premiere-xml) - Converts Final Cut Pro FCPXML timelines to Premiere Pro / Final Cut Pro 7 XML (xmeml) and back, in JavaScript without dependencies.
 - [ffmpeg.js](https://github.com/Kagami/ffmpeg.js) - Javascript FFmpeg bindings, port of FFmpeg with Emscripten.
 - [jMuxer](https://github.com/samirkumardas/jmuxer) - A simple javascript mp4 muxer for non-standard streaming communications protocol.
 - [remotion](https://github.com/remotion-dev/remotion) - Create Videos programmatically with React.
