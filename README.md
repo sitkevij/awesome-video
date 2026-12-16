@@ -268,6 +268,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [tensorflow-io](https://github.com/tensorflow/io) - TensorFlow I/O library for reading and writing video files and working with video datasets.
 - [Video-Summarization](https://github.com/KaiyangZhou/pytorch-vsumm-reinforce) - PyTorch implementation of video summarization using reinforcement learning.
 - [yolov5](https://github.com/ultralytics/yolov5) - Real-time object detection in video streams using YOLOv5.
+- [zebracat-cli](https://github.com/zebracatai/zebracat-cli) - Go command line tool that generates videos from a text idea, script or article through the hosted Zebracat API; needs an account.
 
 ## Video Capture and Recording
 
