@@ -202,6 +202,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 ## Metadata
 
 - [ExifTool](https://exiftool.org/) - Read, write and edit meta information in a wide variety of files including video.
+- [live-photo-inspector](https://github.com/liweitan2046-cyber/live-photo-inspector) - Zero-dependency CLI that verifies Apple Live Photo pairing identifiers and Android Motion Photo XMP offsets.
 - [MediaInfo](https://mediaarea.net/en/MediaInfo) - Convenient unified display of the most relevant technical and tag data for video and audio files.
 - [mpi](https://github.com/sitkevij/mpi) - Rust-based MPEG-4 box inspector with TOML output.
 - [photon](https://github.com/Netflix/photon) - Java implementation of the SMPTE standard, Interoperable Master Format (IMF).
