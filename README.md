@@ -47,6 +47,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [videobench](https://github.com/JNoDuq/videobench) - VMAF PSNR Bitrate Analyzer.
 - [vivict](https://github.com/SVT/vivict) - In-browser tool for subjective comparison of the visual quality of different encodings.
 - [VTCLab Media Analyzer](https://media-analyzer.pro) - In-browser tool that helps to analyze the internal structure of MPEG-TS and MP4/MOV files.
+- [YUVCodec](https://yuvcodec.com) - Client-side Rust/WASM raw YUV/Bayer RAW viewer, PSNR/SSIM/16x16 block-MSE comparator, and H.264/HEVC GOP & Slice QP analyzer.
 - [YUView](https://github.com/IENT/YUView) - The Free and Open Source Cross Platform YUV Viewer with an advanced analytics toolset.
 - [Pulse](https://pulse.beon.live/) - Agentless web tool to test a live stream's latency, buffering and quality (HLS, DASH, WHEP) from a viewer's perspective.
 
