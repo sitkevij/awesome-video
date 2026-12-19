@@ -212,6 +212,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [Bento4](https://github.com/axiomatic-systems/Bento4) - Full-featured MP4 format and MPEG DASH library and tools.
 - [capcut-cli](https://github.com/renezander030/capcut-cli) - Edit CapCut and JianYing project drafts from the command line, including subtitles, timing, speed and volume.
 - [easyVmaf](https://github.com/gdavila/easyVmaf) - Python script to easily compute VMAF using FFmpeg. It allows to deinterlace, scale and sync Ref and Distorted video automatically.
+- [fast-gif89a-lut](https://github.com/localhost-7890/fast-gif89a-lut) - Zero-dependency TypeScript GIF89a encoder for browsers and Node.js using a 5-bit RGB lookup table for palette quantization.
 - [FastlyConvert](https://www.fastlyconvert.com/) - Free online video converter and compressor. Supports MKV to MP4, video compression, video to GIF. Browser-based, no installation required.
 - [FFmpeg](http://ffmpeg.org) - A complete, cross-platform solution to record, convert and stream audio and video.
 - [ffmpeg-explorer](https://github.com/antiboredom/ffmpeg-explorer/) - Interactive FFMPEG Command Generator.
