@@ -271,6 +271,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 
 ## Video Capture and Recording
 
+- [CineShot Studio](https://github.com/ylty1516/cineshot-studio) - Open-source screen recorder and demo video editor for Windows and browser with damped spring auto-zoom, multi-track timeline, and local WebCodecs H.264 MP4/GIF export.
 - [Flowtake](https://github.com/JNX03/Flowtake) - Local-first desktop screen recorder and timeline editor with automatic zoom and local MP4 export.
 - [libcamera](https://libcamera.org/) - Open source camera stack for Linux.
 - [OBS Studio](https://github.com/obsproject/obs-studio) - Free and open source software for video recording and live streaming.
