@@ -40,6 +40,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 
 - [bitrate-plotter](https://github.com/CrypticSignal/bitrate-plotter) - Plots a graph showing the bitrate every second or the bitrate of every GOP.
 - [MpegTsAnalyzer](https://github.com/small-teton/MpegTsAnalyzer) - Analyzer of MPEG2 Transport Stream.
+- [Native IPTV HLS Stream Tester](https://nativetv.app/tools/hls-stream-tester/) - In-browser HLS and M3U8 stream tester for inspecting manifests, checking playback, and verifying live streams locally without uploads.
 - [plot-av](https://github.com/wangyoucao577/plot-av) - Plot Audio/Video streams for better insights.
 - [QCtools](https://github.com/bavc/qctools) - Quality Control Tools for Video Preservation, helps users to analyze and understand digitized video files.
 - [tsduck](https://github.com/tsduck/tsduck) - MPEG Transport Stream Toolkit.
