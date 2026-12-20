@@ -230,6 +230,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [nginx-vod-module](https://github.com/kaltura/nginx-vod-module) - NGINX-based MP4 Repackager.
 - [Olive](https://github.com/olive-editor/olive) - Free non-linear video editor.
 - [ott-packager](https://github.com/cannonbeach/ott-packager) - OTT streaming packager supporting ABR streaming for DASH and HLS.
+- [photo-walkthrough](https://github.com/plotlumestudio/photo-walkthrough) - Command line tool that turns a folder of photos into a walkthrough video, panning or zooming each shot and crossfading between them, built on ffmpeg.
 - [PHP-FFmpeg-video-streaming](https://github.com/aminyazdanpanah/PHP-FFmpeg-video-streaming) - Package media content for online streaming(DASH and HLS) using FFmpeg.
 - [QtAV](https://github.com/wang-bin/QtAV) - A cross-platform multimedia framework based on Qt and FFmpeg.
 - - [remove-audio.com](https://remove-audio.com) — Free browser-based tool to remove audio from video files. Local processing via WebAssembly, no uploads, no signup. Supports MP4, MOV, MKV, AVI, WEBM. Batch up to 20 clips.
