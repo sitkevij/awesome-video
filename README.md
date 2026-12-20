@@ -261,6 +261,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 
 ## Video AI/ML
 
+- [ClipReap](https://freeaiclipper.com/free-clipping-software) - Browser-based AI video clipper that converts long 16:9 videos, streams, and podcasts into captioned 9:16 vertical shorts with full-frame layouts.
 - [deoldify](https://github.com/jantic/DeOldify) - Deep learning based project for colorizing and restoring old images and video.
 - [OpenCV](https://github.com/opencv/opencv) - Open source computer vision and machine learning software library with extensive video processing capabilities.
 - [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first TypeScript CLI and MCP toolkit for coding-agent-driven video composition, editing, generation, and automatic assembly using editable `plan.json` timelines.
