@@ -198,6 +198,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [av-scenechange](https://github.com/rust-av/av-scenechange) - Scene change detection library for video encoding.
 - [mp4parse-rust](https://github.com/mozilla/mp4parse-rust) - Parser for ISO Base Media Format aka video/mp4 written in Rust.
 - [rust-av](https://github.com/rust-av/rust-av) - Multimedia toolkit written in pure Rust.
+- [rustmotion](https://github.com/krilantis/rustmotion) - Rust engine and CLI that renders code-defined 2D compositions to deterministic PNG frame sequences, MP4 and GIF.
 
 ## Metadata
 
