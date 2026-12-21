@@ -224,6 +224,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [Kdenlive](https://github.com/KDE/kdenlive) - Free and open source video editor by KDE.
 - [lossless-cut](https://github.com/mifi/lossless-cut) - Cross platform GUI tool for lossless trimming / cutting of video and audio files using ffmpeg.
 - [lottie-render](https://github.com/steven-panxd/lottie-render) - Render Lottie JSON animations to MP4 using Playwright and FFmpeg, as a Node.js library, command-line tool, or self-hosted HTTP service.
+- [Marly Studio](https://marly.studio/) - Browser-based AI video clipper that turns long streams and uploads into captioned vertical clips matching source FPS (up to 60fps) and removes dead air.
 - [MLT](https://github.com/mltframework/mlt) - MLT Multimedia Framework.
 - [multistreamer](https://github.com/jprjr/multistreamer) - A webapp for publishing video to multiple streaming services at once.
 - [nginx-rtmp-module](https://github.com/arut/nginx-rtmp-module) - NGINX-based Media Streaming Server.
