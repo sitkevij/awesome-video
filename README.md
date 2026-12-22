@@ -48,7 +48,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [videobench](https://github.com/JNoDuq/videobench) - VMAF PSNR Bitrate Analyzer.
 - [vivict](https://github.com/SVT/vivict) - In-browser tool for subjective comparison of the visual quality of different encodings.
 - [VTCLab Media Analyzer](https://media-analyzer.pro) - In-browser tool that helps to analyze the internal structure of MPEG-TS and MP4/MOV files.
-- [YAMS Analyzer](https://yams.zhuwenq.cc/en/analyzer/) - Compares reference pictures and timestamps and traces codec fields to the original bits in recordings and live streams.
+- [YAMS Analyzer](https://yams.zhuwenq.cc/en/#analyzer) - Compares reference pictures and timestamps and traces codec fields to the original bits in recordings and live streams.
 - [YUView](https://github.com/IENT/YUView) - The Free and Open Source Cross Platform YUV Viewer with an advanced analytics toolset.
 
 ## AR/VR/360
@@ -259,6 +259,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [RTSPtoWebRTC](https://github.com/deepch/RTSPtoWebRTC) - RTSP to WebRTC streaming server.
 - [SRT](https://github.com/Haivision/srt) - Secure Reliable Transport protocol for low latency video streaming over unreliable networks.
 - [wrtc](https://github.com/node-webrtc/node-webrtc) - WebRTC implementation for Node.js.
+- [YAMS Server](https://github.com/Leonezz/media-server) - Rust media server that distributes RTMP, RTSP and WebRTC streams over HLS, MPEG-DASH and Media over QUIC.
 
 ## Video AI/ML
 
