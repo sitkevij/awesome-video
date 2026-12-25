@@ -228,6 +228,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [multistreamer](https://github.com/jprjr/multistreamer) - A webapp for publishing video to multiple streaming services at once.
 - [nginx-rtmp-module](https://github.com/arut/nginx-rtmp-module) - NGINX-based Media Streaming Server.
 - [nginx-vod-module](https://github.com/kaltura/nginx-vod-module) - NGINX-based MP4 Repackager.
+- [NovaCut](https://github.com/office212/novacut) - Free open-source video editor for Android and web, multi-track timeline, chroma key, no watermark.
 - [Olive](https://github.com/olive-editor/olive) - Free non-linear video editor.
 - [ott-packager](https://github.com/cannonbeach/ott-packager) - OTT streaming packager supporting ABR streaming for DASH and HLS.
 - [PHP-FFmpeg-video-streaming](https://github.com/aminyazdanpanah/PHP-FFmpeg-video-streaming) - Package media content for online streaming(DASH and HLS) using FFmpeg.
