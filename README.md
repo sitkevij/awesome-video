@@ -109,6 +109,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 ## Players
 
 - [bigscreen-player](https://github.com/bbc/bigscreen-player) - Simplify video and audio playback on a wide range of 'bigscreen' devices (TVs, set-top boxes, games consoles, and streaming devices).
+- [BiliKino](https://github.com/LexianLix/BiliKino) - Third-party Bilibili desktop client for Windows with video and multi-screen live-stream playback.
 - [chimee](https://github.com/Chimeejs/chimee) - A video player framework aims to bring wonderful experience on browser.
 - [clappr](https://github.com/clappr/clappr) - An extensible media player for the web.
 - [dash.js](https://github.com/Dash-Industry-Forum/dash.js) - JavaScript DASH client using Media Source Extension (MSE).
