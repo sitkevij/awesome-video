@@ -61,6 +61,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 - [ccextractor](https://github.com/CCExtractor/ccextractor) - Tool to extract closed captions from video streams.
 - [Picute](https://picute.net/en/tools/subtitle-encoding-converter) - Browser-based tool to repair garbled (mojibake) subtitle files by re-decoding legacy encodings (Shift-JIS, EUC-KR, GB18030, Big5) to UTF-8.
 - [suba](https://github.com/xy3/suba) - Automatically sync VTT or SRT subtitles with video.
+- [subflash](https://github.com/krisnaaroraa-cpu/subflash) - Burns word-by-word animated captions from an SRT onto a video using libass and ffmpeg only.
 - [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) - Free and open source editor for video subtitles.
 - [vtt.js](https://github.com/mozilla/vtt.js) - A JavaScript implementation of the WebVTT specification.
 - [WebVTT](https://www.w3.org/TR/webvtt1/) - WebVTT W3C 'Web Video Text Tracks Format' specification.
