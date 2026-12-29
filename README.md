@@ -39,6 +39,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 ## Analysis tools
 
 - [bitrate-plotter](https://github.com/CrypticSignal/bitrate-plotter) - Plots a graph showing the bitrate every second or the bitrate of every GOP.
+- [CamTestKit Test Patterns](https://camtestkit.com/test-patterns/) - In-browser generator for printable vector camera resolution (ISO 12233, Siemens star, USAF 1951), focus, and SMPTE color bar test patterns.
 - [MpegTsAnalyzer](https://github.com/small-teton/MpegTsAnalyzer) - Analyzer of MPEG2 Transport Stream.
 - [plot-av](https://github.com/wangyoucao577/plot-av) - Plot Audio/Video streams for better insights.
 - [QCtools](https://github.com/bavc/qctools) - Quality Control Tools for Video Preservation, helps users to analyze and understand digitized video files.
