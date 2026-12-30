@@ -39,6 +39,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 ## Analysis tools
 
 - [bitrate-plotter](https://github.com/CrypticSignal/bitrate-plotter) - Plots a graph showing the bitrate every second or the bitrate of every GOP.
+- [Framotion](https://github.com/samiarif02/framotion) - Command-line tool and MCP server for making videos with AI agents, which checks each finished video for black or frozen picture, flashing, loudness and silence, with the second of each problem.
 - [MpegTsAnalyzer](https://github.com/small-teton/MpegTsAnalyzer) - Analyzer of MPEG2 Transport Stream.
 - [plot-av](https://github.com/wangyoucao577/plot-av) - Plot Audio/Video streams for better insights.
 - [QCtools](https://github.com/bavc/qctools) - Quality Control Tools for Video Preservation, helps users to analyze and understand digitized video files.
