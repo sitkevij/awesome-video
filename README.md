@@ -208,6 +208,7 @@ Please take a look at the [contribution guidelines](https://github.com/sitkevij/
 
 ## Media Processing
 
+- [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) - Windows desktop app that extracts 192 kbps MP3 audio from videos with batch processing and an optional trim-before-extract editor.
 - [Av1an](https://github.com/master-of-zen/Av1an) - Cross-platform command-line AV1 / VP9 / HEVC / H264 / VVC encoding framework with per scene quality encoding.
 - [Bento4](https://github.com/axiomatic-systems/Bento4) - Full-featured MP4 format and MPEG DASH library and tools.
 - [capcut-cli](https://github.com/renezander030/capcut-cli) - Edit CapCut and JianYing project drafts from the command line, including subtitles, timing, speed and volume.
